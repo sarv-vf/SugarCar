@@ -1,0 +1,21 @@
+import Link from "next/link";
+import styles from "./Layout.module.css";
+
+function Layout({ children }) {
+  return (
+    <>
+      <header className={styles.header}>
+        <Link href="/">
+          <h2>SugarCar</h2>
+          <p>Choose And Buy your car</p>
+        </Link>
+      </header>
+      <div className={styles.container}>{children}</div>
+      <footer className={styles.footer}>
+        Next.js course | SugarCar Project &copy;
+      </footer>
+    </>
+  );
+}
+
+export default Layout;
