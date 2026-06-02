@@ -16,7 +16,7 @@ function Categories() {
       </Link>
       <Link href="/categories/suv">
         <div>
-          <p>Suv</p>
+          <p>SUV</p>
           <Suv />
         </div>
       </Link>
@@ -26,7 +26,7 @@ function Categories() {
           <Hatchback />
         </div>
       </Link>
-      <Link href="/categories/sedan">
+      <Link href="/categories/sport">
         <div>
           <p>Sport</p>
           <Sport />

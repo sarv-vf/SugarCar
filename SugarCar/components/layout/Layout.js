@@ -7,7 +7,7 @@ function Layout({ children }) {
       <header className={styles.header}>
         <Link href="/">
           <h2>SugarCar</h2>
-          <p>Choose And Buy your car</p>
+          <p>Choose and Buy your car</p>
         </Link>
       </header>
       <div className={styles.container}>{children}</div>
